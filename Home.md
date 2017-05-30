@@ -50,7 +50,7 @@ SQUADS (Equipes)
  
 	
  
-#### 3.3) Apesar da autonomia é necessário alinhamento
+#### 3.3) Junto com a autonomia é necessário **Alinhamento**
  
 - As Squads devem estar alinhadas para atingir objetivos que são interesse comuns da empresa.
  
