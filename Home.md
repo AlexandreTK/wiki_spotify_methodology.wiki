@@ -37,7 +37,9 @@ Segundo Henrik Kniberg, um dos coaches agil do Spotify, grande parte da estrutur
 - Minimiza-se entregas de uma equipe para outra, e a espera de uma pela outra. Diminuindo a dependência entre as equipes é mais fácil de expandir a companhia como um todo.
  
 **Exemplos:**
+
 SQUADS (Equipes)
+
 - Uma Squad é uma equipe pequena, com diversas funções, que gerencia a si própria, se organiza. Normalmente, é formada por menos de 8 pessoas.
 
 - Cada Squad tem uma missão específica, podendo ser, inclusive, algo técnico. Por exemplo, “fazer com que Spotify seja a melhor plataforma para descobrir músicas”.
