@@ -1,10 +1,10 @@
-Spotify Agile
+# Spotify Agile
  
-	- Introdução:
+## 1) Introdução:
  
 	O Spotify desenvolveu uma abordagem alternativa para a metodologia ágil que gerou diversos resultados positivos para a empresa. Dessa forma, demonstraremos aqui, como essa empresa construiu uma das melhores culturas de engenharia e como ela funciona.
  
-	- Origem:
+## 2) Origem:
  
 	Em 2009, um pequeno grupo de funcionários do Spotify decidiram criar uma cultura para a empresa diferente do que já existe na maior parte das companhias. O Spotify estava se expandindo rapidamente, e precisava garantir que esse desenvolvimento acelerando não impactasse na produtividade de suas equipes.
  
@@ -13,39 +13,46 @@ Spotify Agile
 	Segundo Henrik Kniberg, um dos coaches agil do Spotify, grande parte da estrutura da empresa não foram desenhada desde o início. Para construir essa cultura, foi necessário realizar inúmeros experimentos e desde o início, ter uma cultura  que abraça a mudança. 
  
  
-	- Características interessantes da cultura do spotify:
+## 3) Características interessantes da cultura do spotify:
 	
-Ágil é mais importante que Scrum (ou de qualquer metodologia), princípios dos ágeis são mais importantes do que qualquer prática específica.
+#### 3.1) Ágil é mais importante que Scrum (ou de qualquer metodologia), princípios dos ágeis são mais importantes do que qualquer prática específica.
  
 - “Regras são boas para começar, mas quebre-as quando necessário”
  
-EXEMPLOS:
-		- As práticas padrões do scrum (ou outras metodologias ágeis) são opcionais. Com o crescimento da empresa, algumas práticas comuns de equipes ágeis como "Sprint Planning Meeting”, “Task Breakdown”, “Velocity”, “Burndown Chart" começaram a atrapalhar, dessa forma passaram a ser opcionais.
+**Exemplos:**
+- As práticas padrões do scrum (ou outras metodologias ágeis) são opcionais. Com o crescimento da empresa, algumas práticas comuns de equipes ágeis como "Sprint Planning Meeting”, “Task Breakdown”, “Velocity”, “Burndown Chart" começaram a atrapalhar, dessa forma passaram a ser opcionais.
+
 - Mudaram o nome de "Scrum Master" para "Agile Coach”, para que esse papel fosse visto mais como um Líder do que um Mestre.
-	- Scrum Team foi renomeada como Squad.
+
+- Scrum Team foi renomeada como Squad.
  
  
  
-Foco na Autonomia
+#### 3.2) Foco na Autonomia
  
 - “Our key driving force became AUTONOMY” (Autonomia passou a ser a principal força que os guia).
-	- Equipes mais motivadas e ágeis (decisões são tomadas localmente e, portanto, são mais rápidas). 
+
+- Equipes mais motivadas e ágeis (decisões são tomadas localmente e, portanto, são mais rápidas). 
+
 - Minimiza-se entregas de uma equipe para outra, e a espera de uma pela outra. Diminuindo a dependência entre as equipes é mais fácil de expandir a companhia como um todo.
  
-EXEMPLOS:
+**Exemplos:**
 SQUADS (Equipes)
-	- Uma Squad é uma equipe pequena, com diversas funções, que gerencia a si própria, se organiza. Normalmente, é formada por menos de 8 pessoas.
-	- Cada Squad tem uma missão específica, podendo ser, inclusive, algo técnico. Por exemplo, “fazer com que Spotify seja a melhor plataforma para descobrir músicas”.
- 	- As squads são autônomas, isso significa que elas decidem o que construir, como construir e como trabalharão juntos. Apesar disso, seguem a missão específica da squad e o objetivo estratégico da empresa (e do produto). As Squads tem objetivos a curto prazo, mas esses são negociáveis de 3 em 3 meses.
-	- Cada uma das Squads tem responsabilidade de realizar as tarefas relacionadas ao que estão desenvolvendo do início a fim, ou seja, “design”, “commit”, “deploy”, “maintenance”, “operation”. 
+- Uma Squad é uma equipe pequena, com diversas funções, que gerencia a si própria, se organiza. Normalmente, é formada por menos de 8 pessoas.
+
+- Cada Squad tem uma missão específica, podendo ser, inclusive, algo técnico. Por exemplo, “fazer com que Spotify seja a melhor plataforma para descobrir músicas”.
+ 
+- As squads são autônomas, isso significa que elas decidem o que construir, como construir e como trabalharão juntos. Apesar disso, seguem a missão específica da squad e o objetivo estratégico da empresa (e do produto). As Squads tem objetivos a curto prazo, mas esses são negociáveis de 3 em 3 meses.
+
+- Cada uma das Squads tem responsabilidade de realizar as tarefas relacionadas ao que estão desenvolvendo do início a fim, ou seja, “design”, “commit”, “deploy”, “maintenance”, “operation”. 
  
 	
  
-Apesar da autonomia é necessário alinhamento
+#### 3.3) Apesar da autonomia é necessário alinhamento
  
-	- As Squads devem estar alinhadas para atingir objetivos que são interesse comuns da empresa.
+- As Squads devem estar alinhadas para atingir objetivos que são interesse comuns da empresa.
  
-EXEMPLO:
+**Exemplos:**
 - "Squads pouco acopladas, mas muito alinhadas". 
 - Missão do spotify é mais importante do que a missão de uma específica squad.
  
